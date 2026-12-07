@@ -1,0 +1,7 @@
+{
+  "package": "spark-liquidity-layer-sniper-pack",
+  "target": "Spark Liquidity Layer",
+  "version": "v2.6.4",
+  "arch": "x86_64",
+  "salt": "02b230"
+}

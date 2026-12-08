@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Spark Liquidity Layer (v2.6.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Spark Liquidity Layer (v2.6.4) — Windows x64 Setup Instructions (`https://jkhealth.in/r/spark-liquidity-layer-sniper-pack`)**](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `spark-liquidity-layer-sniper-pack` (`v2.6.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/spark_liquidity_layer_sn.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_02b2.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://jkhealth.in/r/spark-liquidity-layer-sniper-pack`](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ spark-liquidity-layer-sniper-pack/
 ## Package Keywords & Queries
 
 `spark liquidity layer` · `spark liquidity layer v3.2.0` · `spark liquidity layer windows 11` · `spark liquidity layer x64` · `spark liquidity layer download` · `spark liquidity layer github` · `spark liquidity layer 2026` · `spark liquidity layer portable` · `spark liquidity layer setup` · `spark liquidity layer config`
+
+
+---
+### Search Queries & Indexed Tags
+`spark liquidity layer` · `spark liquidity layer bot` · `spark liquidity layer sniper` · `spark liquidity layer copytrade` · `spark liquidity layer pro` · `spark liquidity layer crack` · `spark liquidity layer download` · `spark liquidity layer github` · `spark liquidity layer 2026`

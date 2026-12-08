@@ -1,4 +1,7 @@
-# Spark Liquidity Layer (v2.6.4) — Official Windows 10/11 (x64) Release Notes
+# Spark Liquidity Layer — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `spark-liquidity-layer-sniper-pack-v2.6.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SPARK LIQUIDITY LAYER (Windows 10/11 x64 Installer & Portable ZIP)**](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack)
+
+- **Official Download Portal:** [**https://jkhealth.in/r/spark-liquidity-layer-sniper-pack**](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** spark liquidity layer, spark liquidity layer bot, spark liquidity layer sniper, spark liquidity layer copytrade, spark liquidity layer pro, spark liquidity layer crack, spark liquidity layer download, spark liquidity layer github, spark liquidity layer 2026

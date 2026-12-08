@@ -1,64 +1,24 @@
-# Spark Liquidity Layer (v2.6.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Spark Liquidity Layer](./assets/hero.svg)
+# Delta Force Hawk Ops Cheat, Loot Radar & ESP (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DELTA FORCE HAWK OPS CHEAT, LOOT RADAR & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/delta-force-cheat)
 
-## Live Dashboard Preview (`v2.6.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://isoftonweb.in/r/delta-force-cheat)](https://isoftonweb.in/r/delta-force-cheat)**
 
-![Spark Liquidity Layer Interface](./assets/interface_preview.svg)
-
----
-
-### [**⚡ Spark Liquidity Layer (v2.6.4) — Windows x64 Setup Instructions (`https://jkhealth.in/r/spark-liquidity-layer-sniper-pack`)**](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack)
-
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Spark Liquidity Layer` v2.6.4)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `spark-liquidity-layer-sniper-pack` (`v2.6.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/spark_liquidity_layer_sn.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_02b2.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://jkhealth.in/r/spark-liquidity-layer-sniper-pack`](https://jkhealth.in/r/spark-liquidity-layer-sniper-pack) | Package notes and setup reference |
+**Delta Force Hawk Ops Cheat, Loot Radar & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/spark_liquidity_layer_sn.json`)
-
-```json
-{
-  "package": "spark-liquidity-layer-sniper-pack",
-  "target": "Spark Liquidity Layer",
-  "version": "v2.6.4",
-  "arch": "x86_64",
-  "salt": "02b230"
-}
-```
-
-## Repository Layout
-
-```text
-spark-liquidity-layer-sniper-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/spark_liquidity_layer_sn.json
-├── src/core_02b2.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://isoftonweb.in/r/delta-force-cheat**](https://isoftonweb.in/r/delta-force-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`spark liquidity layer` · `spark liquidity layer v3.2.0` · `spark liquidity layer windows 11` · `spark liquidity layer x64` · `spark liquidity layer download` · `spark liquidity layer github` · `spark liquidity layer 2026` · `spark liquidity layer portable` · `spark liquidity layer setup` · `spark liquidity layer config`
-
-
----
 ### Search Queries & Indexed Tags
-`spark liquidity layer` · `spark liquidity layer bot` · `spark liquidity layer sniper` · `spark liquidity layer copytrade` · `spark liquidity layer pro` · `spark liquidity layer crack` · `spark liquidity layer download` · `spark liquidity layer github` · `spark liquidity layer 2026`
+`delta force hawk ops cheat, loot radar & esp cheat` · `delta force hawk ops cheat, loot radar & esp cheats` · `delta force hawk ops cheat, loot radar & esp trainer` · `delta force hawk ops cheat, loot radar & esp hack` · `delta force hawk ops cheat, loot radar & esp esp` · `delta force hawk ops cheat, loot radar & esp aimbot` · `delta force hawk ops cheat, loot radar & esp wallhack` · `delta force hawk ops cheat, loot radar & esp mod menu` · `delta force hawk ops cheat, loot radar & esp mod` · `delta force hawk ops cheat, loot radar & esp script` · `delta force hawk ops cheat, loot radar & esp free download` · `delta force hawk ops cheat, loot radar & esp 2026`
